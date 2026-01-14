@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DAL_Bookstore\DAL_Bookstore.csproj" />
+    <ProjectReference Include="..\DTO_Bookstore\DTO_Bookstore.csproj" />
+  </ItemGroup>
+
+</Project>
